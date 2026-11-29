@@ -60,6 +60,10 @@ seconds** (measured 2026-11-25 on the live service).
    (press the board's button to enter the bootloader, then
    **Upload**, over WebHID).
 
+### Test it on the board
+
+Upload from the web editor: connect the board, press its button once to enter the bootloader, click **Upload**, and pick **One Dollar Computer** in the browser prompt (first time in that browser only). To iterate, edit, recompile, and upload again the same way. **If the board seems stuck:** disconnect the USB cable, **hold the button down while you reconnect it**, then release — the board starts in the bootloader whatever program is installed, so you can upload the blink program above and recover. Full steps: "Test it on the board" in the agent guide (https://odc.rs/mcp/agent-guide.md).
+
 ## Program shape
 
 Every program is one complete file:

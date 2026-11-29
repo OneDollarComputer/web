@@ -47,3 +47,5 @@ Give your agent this link — [odc.rs/mcp](https://odc.rs/mcp) — and ask it to
 - **Used the `mcpServers` key by hand:** that's the format for the new Copilot harness files (`~/.copilot/mcp-config.json`, workspace-root `.mcp.json`). The classic `.vscode/mcp.json` needs `servers` — or just use the **MCP: Add Server** flow above and VS Code writes the right one.
 
 More: [General Guide](https://odc.rs/mcp/agents/general.md)
+
+When your program compiles, the agent guide's closing section — [Test it on the board](https://odc.rs/mcp/agent-guide.md) — covers uploading it from the web editor, and the hold-the-button rescue if the board ever seems stuck.

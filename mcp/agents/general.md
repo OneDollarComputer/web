@@ -66,3 +66,13 @@ From there the loop is the fun part: ask your agent to create a project, write t
 ## How it works / privacy
 
 The server is a small program that runs **on your own machine**, started by your agent. It talks only to the One Dollar Computer service, over HTTPS, using your pairing token — and only to your own account. There is no third party in between: your agent, the server on your machine, and your account. Unpair or revoke the token on the site at any time and the connection is gone.
+
+## Test it on the board
+
+A compiled program only becomes real when it runs on the board — and this part is done by hand: the agent cannot press the button for you.
+
+1. **Upload** — open the web editor with your project, connect the board by USB, and press the board's button once to enter the bootloader. Click **Upload**; the first time in this browser, pick **One Dollar Computer** in the browser's device prompt. Wait for the upload to finish — the new program starts running right away.
+2. **The loop** — change the code, compile again, upload again the same way: edit → compile → button → Upload.
+3. **If the board seems stuck** — a misbehaving program, or an Upload that cannot find the board, is not a dead board. Disconnect the USB cable, **hold the button down and, while still holding it, connect the cable again**, then release. The board starts in the bootloader no matter what program is installed. Upload the blink program from the Quickstart to get back to a known-good state, then carry on.
+
+The button exists only to enter the bootloader — it is not an input for your programs.

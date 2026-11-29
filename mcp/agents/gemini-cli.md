@@ -42,3 +42,5 @@ Give your agent this link — [odc.rs/mcp](https://odc.rs/mcp) — and ask it to
 - **Wrong file:** user settings live at `~/.gemini/settings.json`; a `.gemini/settings.json` in a project only applies inside that project.
 
 More: [General Guide](https://odc.rs/mcp/agents/general.md)
+
+When your program compiles, the agent guide's closing section — [Test it on the board](https://odc.rs/mcp/agent-guide.md) — covers uploading it from the web editor, and the hold-the-button rescue if the board ever seems stuck.

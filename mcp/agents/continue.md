@@ -39,3 +39,5 @@ Give your agent this link — [odc.rs/mcp](https://odc.rs/mcp) — and ask it to
 - **Tools don't appear:** MCP tools are only available in **Agent** mode, not in Chat or Edit mode.
 
 More: [General Guide](https://odc.rs/mcp/agents/general.md)
+
+When your program compiles, the agent guide's closing section — [Test it on the board](https://odc.rs/mcp/agent-guide.md) — covers uploading it from the web editor, and the hold-the-button rescue if the board ever seems stuck.

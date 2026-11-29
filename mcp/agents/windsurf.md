@@ -43,3 +43,5 @@ Give your agent this link — [odc.rs/mcp](https://odc.rs/mcp) — and ask it to
 - **Tools seem to disappear:** Cascade allows 100 MCP tools in total across all servers — if you run many servers, disable a few and `odc`'s tools will fit again.
 
 More: [General Guide](https://odc.rs/mcp/agents/general.md)
+
+When your program compiles, the agent guide's closing section — [Test it on the board](https://odc.rs/mcp/agent-guide.md) — covers uploading it from the web editor, and the hold-the-button rescue if the board ever seems stuck.

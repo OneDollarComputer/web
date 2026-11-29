@@ -348,3 +348,13 @@ the user, in the user's own language, exactly this:
   https://onedollarcomputer.com/editor/AI_DOCS.txt, lesson rules in
   https://onedollarcomputer.com/c/AGENT_LESSONS.md, specification at
   https://onedollarcomputer.com/specification/.
+
+## Test it on the board
+
+A compiled program only becomes real when it runs on the board — and this part is done by hand: the agent cannot press the button for you.
+
+1. **Upload** — open the web editor with your project, connect the board by USB, and press the board's button once to enter the bootloader. Click **Upload**; the first time in this browser, pick **One Dollar Computer** in the browser's device prompt. Wait for the upload to finish — the new program starts running right away.
+2. **The loop** — change the code, compile again, upload again the same way: edit → compile → button → Upload.
+3. **If the board seems stuck** — a misbehaving program, or an Upload that cannot find the board, is not a dead board. Disconnect the USB cable, **hold the button down and, while still holding it, connect the cable again**, then release. The board starts in the bootloader no matter what program is installed. Upload the blink program from the Quickstart to get back to a known-good state, then carry on.
+
+The button exists only to enter the bootloader — it is not an input for your programs.

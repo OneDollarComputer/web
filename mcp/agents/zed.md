@@ -43,3 +43,5 @@ Give your agent this link — [odc.rs/mcp](https://odc.rs/mcp) — and ask it to
 - **`npx` not found:** Zed launched from the dock/Finder may not inherit your shell's PATH (common with nvm/fnm). Install Node system-wide, or put the full path to `npx` in `command`.
 
 More: [General Guide](https://odc.rs/mcp/agents/general.md)
+
+When your program compiles, the agent guide's closing section — [Test it on the board](https://odc.rs/mcp/agent-guide.md) — covers uploading it from the web editor, and the hold-the-button rescue if the board ever seems stuck.
